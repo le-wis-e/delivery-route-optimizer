@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../web"
+		},
+		{
+			"path": "../cpp_c"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "web"
+	}
+}
